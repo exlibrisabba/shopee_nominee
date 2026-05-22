@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shopee Values Star Awards 2026 — Nomination</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --orange: #EE4D2D; --orange-dark: #C93D20; --orange-light: #FFF3F0; --orange-mid: #FFCBBF;
+    --green: #27AE60; --green-light: #EAFAF1;
+    --red: #E74C3C; --red-light: #FDEDEC;
+    --blue: #2471A3; --blue-light: #EBF5FB; --blue-mid: #AED6F1;
+    --purple: #7D3C98; --purple-light: #F5EEF8; --purple-mid: #C39BD3;
+    --teal: #117A65; --teal-light: #E8F8F5; --teal-mid: #A2D9CE;
+    --amber: #B7770D; --amber-light: #FEFDE7; --amber-mid: #F9E79F;
+    --gray: #888; --text: #1A1A1A; --border: #F0E8E5; --bg: #FFF8F6; --card: #FFFFFF;
+    --shadow: 0 4px 24px rgba(238,77,45,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  /* HEADER */
+  .site-header { background: white; border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; gap: 12px; flex-wrap: wrap; }
+  .logo-group { display: flex; align-items: center; gap: 10px; }
+  .logo-pill { background: var(--orange); color: white; font-weight: 900; font-size: 16px; padding: 5px 12px; border-radius: 8px; letter-spacing: -0.5px; }
+  .logo-label { font-size: 13px; font-weight: 700; color: #555; }
+  .header-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .header-badge { background: var(--orange-light); color: var(--orange); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--orange-mid); text-transform: uppercase; letter-spacing: 0.5px; }
+  .tally-btn { background: var(--text); color: white; font-size: 12px; font-weight: 800; font-family: 'Nunito', sans-serif; padding: 6px 14px; border-radius: 20px; border: none; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: background 0.2s; }
+  .tally-btn:hover { background: #333; }
+  .tally-count { background: var(--orange); color: white; font-size: 11px; font-weight: 900; width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
+
+  /* HERO */
+  .hero { text-align: center; padding: 52px 24px 40px; background: linear-gradient(180deg, #fff 0%, var(--bg) 100%); border-bottom: 1px solid var(--border); }
+  .hero-star { font-size: 40px; margin-bottom: 10px; display: block; }
+  .hero h1 { font-size: clamp(22px, 4vw, 32px); font-weight: 900; color: var(--text); line-height: 1.2; margin-bottom: 10px; }
+  .hero h1 span { color: var(--orange); }
+  .hero p { font-size: 15px; color: var(--gray); max-width: 500px; margin: 0 auto; line-height: 1.6; }
+
+  /* STEPPER */
+  .stepper { display: flex; align-items: flex-start; justify-content: center; padding: 28px 24px 0; max-width: 640px; margin: 0 auto; }
+  .step-item { display: flex; flex-direction: column; align-items: center; flex: 1; }
+  .step-num { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #e0d8d5; background: white; color: #ccc; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; flex-shrink: 0; }
+  .step-num.active { background: var(--orange); border-color: var(--orange); color: white; box-shadow: 0 0 0 4px rgba(238,77,45,0.15); }
+  .step-num.done { background: #FFCBBF; border-color: #FFCBBF; color: var(--orange-dark); }
+  .step-name { font-size: 10px; font-weight: 700; color: #ccc; margin-top: 6px; text-align: center; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap; }
+  .step-name.active { color: var(--orange); }
+  .step-line { height: 2px; background: #e8e0dc; flex: 1; margin-top: 17px; transition: background 0.3s; }
+  .step-line.done { background: #FFCBBF; }
+
+  /* MAIN */
+  .main { max-width: 640px; margin: 0 auto; padding: 28px 16px 60px; }
+
+  /* CARD */
+  .card { background: var(--card); border-radius: 20px; padding: 32px; box-shadow: var(--shadow); border: 1px solid var(--border); animation: fadeUp 0.35s ease both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  .card-title { font-size: 20px; font-weight: 900; color: var(--text); margin-bottom: 4px; }
+  .card-sub { font-size: 13px; color: var(--gray); margin-bottom: 24px; line-height: 1.5; }
+
+  /* FIELDS */
+  .field { margin-bottom: 18px; }
+  .field label { display: block; font-size: 12px; font-weight: 800; color: #555; margin-bottom: 7px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .field label .opt { font-weight: 500; color: #bbb; text-transform: none; letter-spacing: 0; font-size: 11px; }
+  .field input, .field textarea { width: 100%; border: 1.5px solid #EDE8E6; border-radius: 12px; padding: 11px 14px; font-size: 14px; font-family: 'Nunito', sans-serif; color: var(--text); background: #FDFBFA; transition: border-color 0.2s, box-shadow 0.2s; outline: none; -webkit-appearance: none; }
+  .field input:focus, .field textarea:focus { border-color: var(--orange); background: white; box-shadow: 0 0 0 3px rgba(238,77,45,0.1); }
+  .field textarea { resize: vertical; min-height: 140px; line-height: 1.65; }
+  .field-error { font-size: 12px; color: var(--red); font-weight: 700; margin-top: 5px; }
+
+  /* TIP */
+  .tip { background: var(--orange-light); border-left: 3px solid var(--orange); border-radius: 0 10px 10px 0; padding: 11px 14px; font-size: 13px; color: #7a4030; margin-bottom: 20px; line-height: 1.55; }
+
+  /* BUTTONS */
+  .btn-row { display: flex; gap: 10px; justify-content: flex-end; margin-top: 28px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 7px; padding: 11px 22px; border-radius: 12px; font-size: 14px; font-weight: 800; font-family: 'Nunito', sans-serif; cursor: pointer; transition: all 0.18s ease; border: none; text-decoration: none; }
+  .btn-primary { background: var(--orange); color: white; }
+  .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); box-shadow: 0 4px 14px rgba(238,77,45,0.3); }
+  .btn-primary:active { transform: translateY(0); }
+  .btn-primary:disabled { background: var(--orange-mid); color: white; cursor: not-allowed; transform: none; box-shadow: none; }
+  .btn-ghost { background: white; color: #666; border: 1.5px solid #E0D8D5; }
+  .btn-ghost:hover { border-color: var(--orange); color: var(--orange); }
+  .btn-dl { background: #1A1A1A; color: white; }
+  .btn-dl:hover { background: #333; transform: translateY(-1px); }
+
+  /* DIVIDER */
+  .divider { height: 1px; background: #F5F0EE; margin: 24px 0; }
+
+  /* RESULT */
+  .result-block { margin-bottom: 22px; }
+  .result-label { font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px; color: var(--orange); margin-bottom: 8px; }
+  .result-body { font-size: 14px; line-height: 1.75; color: #333; background: #FDFBFA; border-radius: 12px; padding: 14px 16px; border: 1px solid #F0EAE7; }
+  .badge-value { display: inline-flex; align-items: center; gap: 6px; background: var(--orange-light); border: 1.5px solid var(--orange-mid); color: var(--orange-dark); font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 20px; }
+  .badge-principle { display: inline-flex; align-items: center; gap: 6px; background: var(--blue-light); border: 1.5px solid var(--blue-mid); color: var(--blue); font-size: 13px; font-weight: 800; padding: 7px 14px; border-radius: 20px; }
+  .badge-reason { font-size: 12px; color: #888; margin-top: 7px; line-height: 1.55; font-style: italic; }
+
+  /* NOMINEE CHIP */
+  .nominee-chip { display: flex; align-items: center; gap: 12px; background: var(--orange-light); border-radius: 12px; padding: 12px 16px; margin-bottom: 24px; border: 1px solid var(--orange-mid); }
+  .nominee-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--orange); color: white; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0; }
+  .nominee-info { flex: 1; min-width: 0; }
+  .nominee-name-chip { font-size: 14px; font-weight: 800; color: var(--text); }
+  .nominee-meta { font-size: 12px; color: var(--gray); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* LOADING */
+  .loading-card { text-align: center; padding: 40px 20px; }
+  .spinner { width: 44px; height: 44px; border: 3px solid var(--orange-mid); border-top-color: var(--orange); border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 16px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .loading-text { font-size: 14px; font-weight: 700; color: var(--orange); }
+  .loading-sub { font-size: 12px; color: var(--gray); margin-top: 4px; }
+
+  /* SUCCESS */
+  .success-icon { font-size: 60px; margin-bottom: 14px; text-align: center; }
+  .success-title { font-size: 24px; font-weight: 900; color: var(--text); margin-bottom: 8px; text-align: center; }
+  .summary-box { background: var(--orange-light); border-radius: 14px; padding: 18px 20px; border: 1px solid var(--orange-mid); margin: 20px 0; }
+  .summary-box-title { font-size: 10px; font-weight: 900; color: var(--orange); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 12px; }
+  .summary-row { font-size: 13px; color: #444; line-height: 2.1; display: flex; gap: 8px; }
+  .sheet-link-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--green-light); color: var(--green); border: 1.5px solid #A9DFBF; border-radius: 12px; padding: 10px 18px; font-size: 13px; font-weight: 800; font-family: 'Nunito', sans-serif; text-decoration: none; transition: all 0.2s; cursor: pointer; }
+  .sheet-link-btn:hover { background: #D5F5E3; }
+  .sheet-status { border-radius: 10px; padding: 10px 14px; font-size: 13px; font-weight: 700; margin-top: 12px; }
+  .sheet-status.ok { background: var(--green-light); color: #1E8449; }
+  .sheet-status.err { background: var(--red-light); color: #922B21; }
+  .dl-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+
+  /* ── TALLY PANEL ── */
+  .tally-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 200; overflow-y: auto; padding: 24px 16px 48px; }
+  .tally-overlay.open { display: block; }
+  .tally-panel { background: white; border-radius: 24px; max-width: 720px; margin: 0 auto; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.2); animation: fadeUp 0.3s ease both; }
+  .tally-header { background: var(--text); color: white; padding: 24px 28px; display: flex; align-items: center; justify-content: space-between; }
+  .tally-header h2 { font-size: 20px; font-weight: 900; }
+  .tally-header p { font-size: 13px; opacity: 0.6; margin-top: 2px; }
+  .tally-close { background: rgba(255,255,255,0.15); border: none; color: white; width: 32px; height: 32px; border-radius: 50%; font-size: 18px; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background 0.2s; }
+  .tally-close:hover { background: rgba(255,255,255,0.25); }
+  .tally-body { padding: 28px; }
+
+  /* STAT CARDS */
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .stat-card { background: var(--bg); border-radius: 14px; padding: 16px; border: 1px solid var(--border); text-align: center; }
+  .stat-num { font-size: 32px; font-weight: 900; color: var(--orange); line-height: 1; }
+  .stat-label { font-size: 11px; font-weight: 700; color: var(--gray); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.4px; }
+
+  /* TALLY SECTION */
+  .tally-section { margin-bottom: 28px; }
+  .tally-section-title { font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gray); margin-bottom: 14px; }
+
+  /* BAR ROWS */
+  .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .bar-label { font-size: 13px; font-weight: 700; color: var(--text); min-width: 160px; flex-shrink: 0; }
+  .bar-track { flex: 1; background: #F0EAE7; border-radius: 20px; height: 10px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 20px; transition: width 0.6s ease; }
+  .bar-count { font-size: 13px; font-weight: 800; color: var(--text); min-width: 24px; text-align: right; }
+
+  /* VALUE COLORS */
+  .fill-serve   { background: #EE4D2D; }
+  .fill-adapt   { background: #E67E22; }
+  .fill-run     { background: #F1C40F; }
+  .fill-commit  { background: #27AE60; }
+  .fill-humble  { background: #8E44AD; }
+  /* PRINCIPLE COLORS */
+  .fill-growth  { background: #2980B9; }
+  .fill-ux      { background: #16A085; }
+  .fill-eff     { background: #D35400; }
+  .fill-risk    { background: #C0392B; }
+
+  /* NOMINEES TABLE */
+  .nominees-list { display: flex; flex-direction: column; gap: 10px; }
+  .nominee-row { background: var(--bg); border-radius: 12px; padding: 14px 16px; border: 1px solid var(--border); display: flex; align-items: flex-start; gap: 12px; }
+  .nom-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: white; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; flex-shrink: 0; }
+  .nom-info { flex: 1; min-width: 0; }
+  .nom-name { font-size: 14px; font-weight: 800; color: var(--text); }
+  .nom-meta { font-size: 12px; color: var(--gray); margin-top: 1px; }
+  .nom-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .nom-badge { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 12px; }
+  .nom-badge-v { background: var(--orange-light); color: var(--orange-dark); border: 1px solid var(--orange-mid); }
+  .nom-badge-p { background: var(--blue-light); color: var(--blue); border: 1px solid var(--blue-mid); }
+  .nom-ts { font-size: 11px; color: #bbb; margin-top: 4px; }
+  .empty-state { text-align: center; padding: 40px 20px; color: var(--gray); }
+  .empty-state .empty-icon { font-size: 40px; margin-bottom: 10px; }
+  .empty-state p { font-size: 14px; }
+
+  .tally-footer { padding: 16px 28px 24px; display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; border-top: 1px solid var(--border); }
+
+  /* RESPONSIVE */
+  @media (max-width: 500px) {
+    .card { padding: 22px 18px; }
+    .stepper { padding: 20px 12px 0; }
+    .step-name { font-size: 9px; }
+    .btn-row { justify-content: stretch; }
+    .btn { flex: 1; justify-content: center; }
+    .hero { padding: 36px 16px 28px; }
+    .bar-label { min-width: 110px; font-size: 12px; }
+    .tally-body { padding: 20px 16px; }
+    .tally-header { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="logo-group">
+    <span class="logo-pill">shopee</span>
+    <span class="logo-label">Values Star Awards</span>
+  </div>
+  <div class="header-right">
+    <button class="tally-btn" onclick="openTally()">
+      📊 View Tally <span class="tally-count" id="tallyCount">0</span>
+    </button>
+    <span class="header-badge">⭐ 2026</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="hero-star">🌟</span>
+  <h1>Nominate a <span>Values Star</span></h1>
+  <p>Recognize a teammate who goes above and beyond to embody Shopee's values. Takes less than 3 minutes.</p>
+</section>
+
+<!-- STEPPER -->
+<div class="stepper" id="stepper">
+  <div class="step-item">
+    <div class="step-num active" id="snum-0">1</div>
+    <div class="step-name active" id="sname-0">Nominee</div>
+  </div>
+  <div class="step-line" id="sline-0"></div>
+  <div class="step-item">
+    <div class="step-num" id="snum-1">2</div>
+    <div class="step-name" id="sname-1">Reasons</div>
+  </div>
+  <div class="step-line" id="sline-1"></div>
+  <div class="step-item">
+    <div class="step-num" id="snum-2">3</div>
+    <div class="step-name" id="sname-2">Write-up</div>
+  </div>
+  <div class="step-line" id="sline-2"></div>
+  <div class="step-item">
+    <div class="step-num" id="snum-3">4</div>
+    <div class="step-name" id="sname-3">Done</div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- STEP 0 -->
+  <div id="step-0" class="card">
+    <div class="card-title">Who are you nominating?</div>
+    <div class="card-sub">Enter the nominee's details — this helps us tailor the write-up to their role.</div>
+    <div class="field">
+      <label>Full Name *</label>
+      <input type="text" id="nomineeName" placeholder="e.g. Maria Santos" />
+      <div class="field-error" id="err-name" style="display:none">Please enter the nominee's full name.</div>
+    </div>
+    <div class="field">
+      <label>Work Email *</label>
+      <input type="email" id="nomineeEmail" placeholder="e.g. maria.santos@shopee.com" />
+      <div class="field-error" id="err-email" style="display:none">Please enter a valid work email.</div>
+    </div>
+    <div class="field">
+      <label>Role / Job Title *</label>
+      <input type="text" id="nomineeRole" placeholder="e.g. Senior Operations Analyst" />
+      <div class="field-error" id="err-role" style="display:none">Please enter the nominee's role.</div>
+    </div>
+    <div class="field">
+      <label>Team / Department <span class="opt">(optional)</span></label>
+      <input type="text" id="nomineeTeam" placeholder="e.g. Logistics, Seller Experience, Finance" />
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-primary" onclick="goStep1()">Next →</button>
+    </div>
+  </div>
+
+  <!-- STEP 1 -->
+  <div id="step-1" style="display:none" class="card">
+    <div class="card-title">Why do they deserve this?</div>
+    <div class="card-sub">Describe what they did in your own words. The more specific, the stronger the write-up.</div>
+    <div class="tip">💡 <strong>Tip:</strong> Mention the challenge that existed, what the nominee specifically did, and what improved. Numbers and concrete outcomes make nominations stand out!</div>
+    <div class="field">
+      <label>Your Nomination Reason *</label>
+      <textarea id="nominationReason" placeholder='Example: "Maria noticed our seller onboarding was taking 5+ days and causing drop-offs. She mapped the bottlenecks, proposed a new SOP, coordinated with 3 teams, and ran the pilot — cutting onboarding time to under 2 days and improving satisfaction scores by 30%."'></textarea>
+      <div class="field-error" id="err-reason" style="display:none">Please provide more detail (at least 50 characters).</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-ghost" onclick="showStep(0)">← Back</button>
+      <button class="btn btn-primary" onclick="generateWriteup()">✨ Generate Write-up</button>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div id="step-2" style="display:none" class="card">
+    <div id="loadingState" class="loading-card">
+      <div class="spinner"></div>
+      <div class="loading-text">Crafting your nomination…</div>
+      <div class="loading-sub">Analyzing role, context, and contributions</div>
+    </div>
+    <div id="resultState" style="display:none">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;flex-wrap:wrap;gap:8px">
+        <div class="card-title" style="margin:0">Nomination Write-up</div>
+        <span style="background:var(--orange-light);color:var(--orange);font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;border:1px solid var(--orange-mid)">⭐ Values Star 2026</span>
+      </div>
+      <div id="nomineeChip" class="nominee-chip" style="margin-top:14px"></div>
+      <div class="result-block">
+        <div class="result-label">📋 Situation / Task</div>
+        <div class="result-body" id="r-situation"></div>
+      </div>
+      <div class="result-block">
+        <div class="result-label">⚡ Action</div>
+        <div class="result-body" id="r-action"></div>
+      </div>
+      <div class="result-block">
+        <div class="result-label">🏆 Result</div>
+        <div class="result-body" id="r-result"></div>
+      </div>
+      <div class="divider"></div>
+      <div style="margin-bottom:18px">
+        <div class="result-label">🔶 Shopee Value</div>
+        <span class="badge-value" id="r-value-badge"></span>
+        <div class="badge-reason" id="r-value-reason"></div>
+      </div>
+      <div style="margin-bottom:8px">
+        <div class="result-label">🔷 Shopee Principle</div>
+        <span class="badge-principle" id="r-principle-badge"></span>
+        <div class="badge-reason" id="r-principle-reason"></div>
+      </div>
+      <div class="divider"></div>
+      <div class="btn-row">
+        <button class="btn btn-ghost" onclick="showStep(1)">← Edit</button>
+        <button class="btn btn-ghost" onclick="copyWriteup(this)">📋 Copy</button>
+        <button class="btn btn-dl" onclick="downloadTxt()">⬇ TXT</button>
+        <button class="btn btn-dl" onclick="downloadPdf()">🖨 PDF</button>
+        <button class="btn btn-primary" id="submitBtn" onclick="submitNomination()">Submit →</button>
+      </div>
+    </div>
+    <div id="errorState" style="display:none;text-align:center;padding:32px 0">
+      <div style="font-size:40px;margin-bottom:12px">😕</div>
+      <div style="color:var(--red);font-weight:800;font-size:15px;margin-bottom:16px" id="errorMsg">Something went wrong.</div>
+      <div class="btn-row" style="justify-content:center">
+        <button class="btn btn-ghost" onclick="showStep(1)">← Go Back</button>
+        <button class="btn btn-primary" onclick="generateWriteup()">Try Again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div id="step-3" style="display:none" class="card">
+    <div style="padding: 16px 0">
+      <div class="success-icon">🌟</div>
+      <div class="success-title">Nomination Submitted!</div>
+      <div style="font-size:14px;color:var(--gray);margin-bottom:8px;line-height:1.6;text-align:center">
+        Your nomination for <strong id="s-name"></strong> has been recorded.
+      </div>
+      <div id="sheetStatusMsg"></div>
+      <div class="summary-box">
+        <div class="summary-box-title">📄 Nomination Summary</div>
+        <div class="summary-row"><span>🧑</span><span><strong>Name:</strong> <span id="s-fullname"></span></span></div>
+        <div class="summary-row"><span>📧</span><span><strong>Email:</strong> <span id="s-email"></span></span></div>
+        <div class="summary-row"><span>💼</span><span><strong>Role:</strong> <span id="s-role"></span></span></div>
+        <div class="summary-row"><span>🔶</span><span><strong>Value:</strong> <span id="s-value"></span></span></div>
+        <div class="summary-row"><span>🔷</span><span><strong>Principle:</strong> <span id="s-principle"></span></span></div>
+      </div>
+      <div class="dl-row">
+        <button class="btn btn-dl" onclick="downloadTxt()">⬇ Download TXT</button>
+        <button class="btn btn-dl" onclick="downloadPdf()">🖨 Download PDF</button>
+        <button class="btn btn-ghost" onclick="copyWriteup(this)">📋 Copy</button>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+        <a href="https://docs.google.com/spreadsheets/d/1qnhvyUVODZwU5WANjKCJ30kDBSA9h5R83s1GyKd8zdk/edit" target="_blank" class="sheet-link-btn">📊 View Google Sheet</a>
+        <button class="tally-btn" style="border-radius:12px;padding:10px 18px;font-size:13px" onclick="openTally()">📈 View Tally</button>
+      </div>
+      <button class="btn btn-primary" onclick="resetForm()" style="width:100%;justify-content:center">+ Nominate Someone Else</button>
+    </div>
+  </div>
+
+</main>
+
+<!-- ── TALLY PANEL ── -->
+<div class="tally-overlay" id="tallyOverlay" onclick="handleOverlayClick(event)">
+  <div class="tally-panel" id="tallyPanel">
+    <div class="tally-header">
+      <div>
+        <h2>📊 Nominations Tally</h2>
+        <p>Session summary — all submissions from this device</p>
+      </div>
+      <button class="tally-close" onclick="closeTally()">✕</button>
+    </div>
+    <div class="tally-body">
+
+      <!-- STAT CARDS -->
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="t-total">0</div>
+          <div class="stat-label">Total Nominations</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="t-values">0</div>
+          <div class="stat-label">Values Represented</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="t-principles">0</div>
+          <div class="stat-label">Principles Covered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="t-teams">0</div>
+          <div class="stat-label">Teams Represented</div>
+        </div>
+      </div>
+
+      <!-- VALUES BREAKDOWN -->
+      <div class="tally-section">
+        <div class="tally-section-title">🔶 Shopee Values Breakdown</div>
+        <div id="valuesChart"></div>
+      </div>
+
+      <!-- PRINCIPLES BREAKDOWN -->
+      <div class="tally-section">
+        <div class="tally-section-title">🔷 Shopee Principles Breakdown</div>
+        <div id="principlesChart"></div>
+      </div>
+
+      <!-- ALL NOMINEES -->
+      <div class="tally-section">
+        <div class="tally-section-title">🧑 All Nominees</div>
+        <div id="nomineesList"></div>
+      </div>
+
+    </div>
+    <div class="tally-footer">
+      <button class="btn btn-ghost" style="font-size:13px" onclick="downloadTallyTxt()">⬇ Export Summary TXT</button>
+      <button class="btn btn-dl" style="font-size:13px;padding:9px 18px" onclick="downloadTallyPdf()">🖨 Export Summary PDF</button>
+      <button class="btn btn-ghost" style="font-size:12px;color:var(--red);border-color:#F0D0CE" onclick="clearTally()">🗑 Clear All</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const GAS_URL = "https://script.google.com/macros/s/YOUR_DEPLOYED_APPS_SCRIPT_ID/exec";
+const ANTHROPIC_KEY = "YOUR_ANTHROPIC_API_KEY_HERE";
+const STORAGE_KEY = "shopee_nominations_2026";
+
+let currentResult = null;
+
+// ── LOCAL STORAGE ────────────────────────────────────────
+function loadNominations() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+  catch(e) { return []; }
+}
+function saveNomination(entry) {
+  var list = loadNominations();
+  list.push(entry);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+  updateTallyCount();
+}
+function updateTallyCount() {
+  var n = loadNominations().length;
+  document.getElementById("tallyCount").textContent = n;
+}
+
+// ── STEPPER ──────────────────────────────────────────────
+function updateStepper(active) {
+  for (var i = 0; i < 4; i++) {
+    var num = document.getElementById("snum-" + i);
+    var name = document.getElementById("sname-" + i);
+    num.className = "step-num" + (i < active ? " done" : i === active ? " active" : "");
+    num.textContent = i < active ? "✓" : i + 1;
+    name.className = "step-name" + (i === active ? " active" : "");
+    if (i < 3) document.getElementById("sline-" + i).className = "step-line" + (i < active ? " done" : "");
+  }
+}
+function showStep(n) {
+  for (var i = 0; i <= 3; i++) {
+    var el = document.getElementById("step-" + i);
+    if (el) el.style.display = i === n ? "block" : "none";
+  }
+  updateStepper(n);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// ── VALIDATION ───────────────────────────────────────────
+function showErr(id, show) { document.getElementById(id).style.display = show ? "block" : "none"; }
+function goStep1() {
+  var name = document.getElementById("nomineeName").value.trim();
+  var email = document.getElementById("nomineeEmail").value.trim();
+  var role = document.getElementById("nomineeRole").value.trim();
+  var emailOk = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  showErr("err-name", !name); showErr("err-email", !emailOk); showErr("err-role", !role);
+  if (!name || !emailOk || !role) return;
+  showStep(1);
+}
+
+// ── GENERATE ─────────────────────────────────────────────
+async function generateWriteup() {
+  var reason = document.getElementById("nominationReason").value.trim();
+  if (reason.length < 50) { showErr("err-reason", true); return; }
+  showErr("err-reason", false);
+  var name = document.getElementById("nomineeName").value.trim();
+  var email = document.getElementById("nomineeEmail").value.trim();
+  var role = document.getElementById("nomineeRole").value.trim();
+  var team = document.getElementById("nomineeTeam").value.trim();
+
+  showStep(2);
+  document.getElementById("loadingState").style.display = "block";
+  document.getElementById("resultState").style.display = "none";
+  document.getElementById("errorState").style.display = "none";
+
+  var prompt = "You are a professional HR writer crafting a Values Star Award nomination for Shopee.\n\n" +
+    "Nominee name: " + name + "\nNominee email: " + email + "\nNominee role: " + role +
+    (team ? "\nNominee team/department: " + team : "") + "\n\nNominator's reason:\n" + reason +
+    "\n\nGenerate a structured nomination write-up as JSON ONLY (no markdown, no backticks, no preamble):\n\n" +
+    '{\n  "situation_task": "2-4 sentences: team/dept context, challenges/opportunities, specific task assigned.",\n' +
+    '  "action": "2-4 sentences: specific steps taken, innovative approaches, key tasks accomplished.",\n' +
+    '  "result": "2-4 sentences: measurable/qualitative outcomes, specific improvements, impact on org.",\n' +
+    '  "value": "One of: We Serve | We Adapt | We Run | We Commit | We Stay Humble",\n' +
+    '  "value_reason": "One sentence explaining why this value applies.",\n' +
+    '  "principle": "One of: Growth Hacker | User Experience | Efficiency Pioneer | Risk Guardian",\n' +
+    '  "principle_reason": "One sentence explaining why this principle applies."\n}\n\n' +
+    "Keep language professional, warm, specific. Respond with JSON only.";
+
+  try {
+    var res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-api-key": ANTHROPIC_KEY,
+        "anthropic-version": "2023-06-01",
+        "anthropic-dangerous-direct-browser-access": "true"
+      },
+      body: JSON.stringify({ model: "claude-sonnet-4-20250514", max_tokens: 1000, messages: [{ role: "user", content: prompt }] })
+    });
+    var data = await res.json();
+    if (data.error) throw new Error(data.error.message || "API error");
+    var text = (data.content || []).map(function(b) { return b.text || ""; }).join("");
+    var parsed = JSON.parse(text.replace(/```json|```/g, "").trim());
+    currentResult = parsed;
+
+    document.getElementById("r-situation").textContent = parsed.situation_task;
+    document.getElementById("r-action").textContent = parsed.action;
+    document.getElementById("r-result").textContent = parsed.result;
+    var vI = { "We Serve":"🤝","We Adapt":"🔄","We Run":"🏃","We Commit":"💪","We Stay Humble":"🌱" };
+    var pI = { "Growth Hacker":"📈","User Experience":"✨","Efficiency Pioneer":"⚙️","Risk Guardian":"🛡️" };
+    document.getElementById("r-value-badge").textContent = (vI[parsed.value]||"⭐") + " " + parsed.value;
+    document.getElementById("r-value-reason").textContent = parsed.value_reason;
+    document.getElementById("r-principle-badge").textContent = (pI[parsed.principle]||"💡") + " " + parsed.principle;
+    document.getElementById("r-principle-reason").textContent = parsed.principle_reason;
+
+    var initials = name.split(" ").map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();
+    document.getElementById("nomineeChip").innerHTML =
+      '<div class="nominee-avatar">' + initials + '</div>' +
+      '<div class="nominee-info"><div class="nominee-name-chip">' + name + '</div>' +
+      '<div class="nominee-meta">' + role + (team?" · "+team:"") + " · " + email + '</div></div>';
+
+    document.getElementById("loadingState").style.display = "none";
+    document.getElementById("resultState").style.display = "block";
+  } catch(err) {
+    document.getElementById("loadingState").style.display = "none";
+    document.getElementById("errorState").style.display = "block";
+    document.getElementById("errorMsg").textContent = err.message || "Something went wrong. Please try again.";
+  }
+}
+
+// ── BUILD TEXT ───────────────────────────────────────────
+function buildText() {
+  if (!currentResult) return "";
+  var name = document.getElementById("nomineeName").value.trim();
+  var email = document.getElementById("nomineeEmail").value.trim();
+  var role = document.getElementById("nomineeRole").value.trim();
+  var team = document.getElementById("nomineeTeam").value.trim();
+  var ts = new Date().toLocaleString("en-PH", { timeZone: "Asia/Manila" });
+  return "SHOPEE VALUES STAR AWARD NOMINATION 2026\nGenerated: " + ts +
+    "\n════════════════════════════════════════\n\n" +
+    "NAME OF NOMINEE : " + name + "\nEMAIL           : " + email +
+    "\nROLE            : " + role + (team?"\nTEAM            : "+team:"") +
+    "\n\n────────────────────────────────────────\nSITUATION / TASK\n────────────────────────────────────────\n" +
+    currentResult.situation_task +
+    "\n\n────────────────────────────────────────\nACTION\n────────────────────────────────────────\n" +
+    currentResult.action +
+    "\n\n────────────────────────────────────────\nRESULT\n────────────────────────────────────────\n" +
+    currentResult.result +
+    "\n\n════════════════════════════════════════\nSHOPEE VALUE     : " + currentResult.value +
+    "\n" + currentResult.value_reason +
+    "\n\nSHOPEE PRINCIPLE : " + currentResult.principle +
+    "\n" + currentResult.principle_reason + "\n";
+}
+
+function copyWriteup(btn) {
+  var text = buildText();
+  if (!text) return;
+  navigator.clipboard.writeText(text).then(function() {
+    var orig = btn.textContent; btn.textContent = "✓ Copied!";
+    setTimeout(function(){ btn.textContent = orig; }, 2000);
+  });
+}
+
+function downloadTxt() {
+  var text = buildText(); if (!text) return;
+  var name = document.getElementById("nomineeName").value.trim().replace(/\s+/g,"_");
+  var blob = new Blob([text], {type:"text/plain;charset=utf-8"});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a"); a.href = url;
+  a.download = "Nomination_" + name + "_2026.txt";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+}
+
+function downloadPdf() {
+  if (!currentResult) return;
+  var name = document.getElementById("nomineeName").value.trim();
+  var email = document.getElementById("nomineeEmail").value.trim();
+  var role = document.getElementById("nomineeRole").value.trim();
+  var team = document.getElementById("nomineeTeam").value.trim();
+  var ts = new Date().toLocaleString("en-PH", {timeZone:"Asia/Manila"});
+  var win = window.open("","_blank","width=800,height=900");
+  win.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Nomination — '+name+' — 2026</title>' +
+    '<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">' +
+    '<style>body{font-family:Nunito,sans-serif;max-width:680px;margin:40px auto;color:#1a1a1a;padding:0 24px 60px}' +
+    '.hdr{display:flex;align-items:center;gap:12px;margin-bottom:32px;padding-bottom:20px;border-bottom:3px solid #EE4D2D}' +
+    '.logo{background:#EE4D2D;color:white;font-weight:900;font-size:18px;padding:6px 14px;border-radius:8px}' +
+    '.hdr-t h1{font-size:18px;font-weight:900;margin:0}.hdr-t p{font-size:12px;color:#888;margin:2px 0 0}' +
+    '.meta{background:#FFF3F0;border-radius:12px;padding:16px 20px;margin-bottom:28px;border:1px solid #FFCBBF}' +
+    '.mr{font-size:13px;line-height:2;display:flex;gap:8px}.ml{font-weight:800;color:#555;min-width:60px}' +
+    '.sec{margin-bottom:24px}.sl{font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:1.2px;color:#EE4D2D;margin-bottom:8px}' +
+    '.sb{font-size:14px;line-height:1.75;color:#333;background:#FDFBFA;border-radius:10px;padding:14px 16px;border:1px solid #F0EAE7}' +
+    '.div{height:1px;background:#F0EAE7;margin:24px 0}.br{margin-bottom:16px}' +
+    '.badge{display:inline-block;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:800;margin-bottom:6px}' +
+    '.bv{background:#FFF3F0;border:1.5px solid #FFCBBF;color:#C93D20}.bp{background:#EBF5FB;border:1.5px solid #AED6F1;color:#1A5276}' +
+    '.br2{font-size:12px;color:#888;font-style:italic;line-height:1.6}' +
+    '.ft{margin-top:40px;padding-top:16px;border-top:1px solid #eee;font-size:11px;color:#aaa;text-align:center}' +
+    '@media print{body{margin:20px}}</style></head><body>' +
+    '<div class="hdr"><span class="logo">shopee</span><div class="hdr-t"><h1>Values Star Award Nomination</h1><p>2026 · Generated '+ts+'</p></div></div>' +
+    '<div class="meta"><div class="mr"><span class="ml">Name</span><span>'+name+'</span></div>' +
+    '<div class="mr"><span class="ml">Email</span><span>'+email+'</span></div>' +
+    '<div class="mr"><span class="ml">Role</span><span>'+role+(team?" · "+team:"")+'</span></div></div>' +
+    '<div class="sec"><div class="sl">📋 Situation / Task</div><div class="sb">'+currentResult.situation_task+'</div></div>' +
+    '<div class="sec"><div class="sl">⚡ Action</div><div class="sb">'+currentResult.action+'</div></div>' +
+    '<div class="sec"><div class="sl">🏆 Result</div><div class="sb">'+currentResult.result+'</div></div>' +
+    '<div class="div"></div>' +
+    '<div class="br"><div class="sl">🔶 Shopee Value</div><span class="badge bv">'+currentResult.value+'</span><div class="br2">'+currentResult.value_reason+'</div></div>' +
+    '<div class="br"><div class="sl">🔷 Shopee Principle</div><span class="badge bp">'+currentResult.principle+'</span><div class="br2">'+currentResult.principle_reason+'</div></div>' +
+    '<div class="ft">Shopee Values Star Awards 2026 · Nomination generated via internal tool</div>' +
+    '<script>window.onload=function(){window.print();}<\/script></body></html>');
+  win.document.close();
+}
+
+// ── SUBMIT ───────────────────────────────────────────────
+async function submitNomination() {
+  if (!currentResult) return;
+  var btn = document.getElementById("submitBtn");
+  btn.disabled = true; btn.textContent = "Submitting…";
+
+  var name = document.getElementById("nomineeName").value.trim();
+  var email = document.getElementById("nomineeEmail").value.trim();
+  var role = document.getElementById("nomineeRole").value.trim();
+  var team = document.getElementById("nomineeTeam").value.trim();
+  var ts = new Date().toLocaleString("en-PH", {timeZone:"Asia/Manila"});
+
+  document.getElementById("s-name").textContent = name;
+  document.getElementById("s-fullname").textContent = name;
+  document.getElementById("s-email").textContent = email;
+  document.getElementById("s-role").textContent = role + (team?" · "+team:"");
+  document.getElementById("s-value").textContent = currentResult.value;
+  document.getElementById("s-principle").textContent = currentResult.principle;
+
+  // Save to local tally
+  saveNomination({ ts, name, email, role, team,
+    value: currentResult.value, principle: currentResult.principle,
+    situation_task: currentResult.situation_task,
+    action: currentResult.action, result: currentResult.result,
+    value_reason: currentResult.value_reason, principle_reason: currentResult.principle_reason
+  });
+
+  var payload = { timestamp: ts, name, email, role, team,
+    situation_task: currentResult.situation_task, action: currentResult.action,
+    result: currentResult.result, value: currentResult.value, principle: currentResult.principle };
+  try {
+    await fetch(GAS_URL, { method:"POST", mode:"no-cors", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload) });
+    document.getElementById("sheetStatusMsg").innerHTML = '<div class="sheet-status ok">✅ Saved to Google Sheets!</div>';
+  } catch(err) {
+    document.getElementById("sheetStatusMsg").innerHTML = '<div class="sheet-status err">⚠️ Couldn\'t auto-save to sheet. Download or copy to keep a record.</div>';
+  }
+
+  btn.disabled = false; btn.textContent = "Submit →";
+  showStep(3);
+}
+
+// ── RESET ────────────────────────────────────────────────
+function resetForm() {
+  ["nomineeName","nomineeEmail","nomineeRole","nomineeTeam","nominationReason"].forEach(function(id){ document.getElementById(id).value=""; });
+  currentResult = null;
+  document.getElementById("sheetStatusMsg").innerHTML = "";
+  showStep(0);
+}
+
+// ── TALLY PANEL ──────────────────────────────────────────
+var VALUE_COLORS = {
+  "We Serve":"fill-serve","We Adapt":"fill-adapt","We Run":"fill-run",
+  "We Commit":"fill-commit","We Stay Humble":"fill-humble"
+};
+var PRINCIPLE_COLORS = {
+  "Growth Hacker":"fill-growth","User Experience":"fill-ux",
+  "Efficiency Pioneer":"fill-eff","Risk Guardian":"fill-risk"
+};
+var VALUE_ORDER = ["We Serve","We Adapt","We Run","We Commit","We Stay Humble"];
+var PRINCIPLE_ORDER = ["Growth Hacker","User Experience","Efficiency Pioneer","Risk Guardian"];
+
+function openTally() {
+  renderTally();
+  document.getElementById("tallyOverlay").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+function closeTally() {
+  document.getElementById("tallyOverlay").classList.remove("open");
+  document.body.style.overflow = "";
+}
+function handleOverlayClick(e) {
+  if (e.target === document.getElementById("tallyOverlay")) closeTally();
+}
+
+function renderTally() {
+  var list = loadNominations();
+  var total = list.length;
+
+  // Count breakdowns
+  var valueCounts = {}, principalCounts = {}, teams = new Set();
+  list.forEach(function(n) {
+    valueCounts[n.value] = (valueCounts[n.value]||0) + 1;
+    principalCounts[n.principle] = (principalCounts[n.principle]||0) + 1;
+    if (n.team) teams.add(n.team.trim().toLowerCase());
+  });
+
+  document.getElementById("t-total").textContent = total;
+  document.getElementById("t-values").textContent = Object.keys(valueCounts).length;
+  document.getElementById("t-principles").textContent = Object.keys(principalCounts).length;
+  document.getElementById("t-teams").textContent = teams.size;
+
+  // Values chart
+  var maxV = Math.max(1, Math.max.apply(null, VALUE_ORDER.map(function(v){return valueCounts[v]||0;})));
+  document.getElementById("valuesChart").innerHTML = VALUE_ORDER.map(function(v) {
+    var c = valueCounts[v]||0;
+    var pct = Math.round((c/maxV)*100);
+    return '<div class="bar-row">' +
+      '<div class="bar-label">' + v + '</div>' +
+      '<div class="bar-track"><div class="bar-fill ' + (VALUE_COLORS[v]||"") + '" style="width:' + pct + '%"></div></div>' +
+      '<div class="bar-count">' + c + '</div></div>';
+  }).join("");
+
+  // Principles chart
+  var maxP = Math.max(1, Math.max.apply(null, PRINCIPLE_ORDER.map(function(p){return principalCounts[p]||0;})));
+  document.getElementById("principlesChart").innerHTML = PRINCIPLE_ORDER.map(function(p) {
+    var c = principalCounts[p]||0;
+    var pct = Math.round((c/maxP)*100);
+    return '<div class="bar-row">' +
+      '<div class="bar-label">' + p + '</div>' +
+      '<div class="bar-track"><div class="bar-fill ' + (PRINCIPLE_COLORS[p]||"") + '" style="width:' + pct + '%"></div></div>' +
+      '<div class="bar-count">' + c + '</div></div>';
+  }).join("");
+
+  // Nominees list
+  if (list.length === 0) {
+    document.getElementById("nomineesList").innerHTML =
+      '<div class="empty-state"><div class="empty-icon">📭</div><p>No nominations yet. Submit one to see it here!</p></div>';
+    return;
+  }
+  var reversed = list.slice().reverse();
+  document.getElementById("nomineesList").innerHTML = '<div class="nominees-list">' +
+    reversed.map(function(n) {
+      var initials = n.name.split(" ").map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();
+      return '<div class="nominee-row">' +
+        '<div class="nom-avatar">' + initials + '</div>' +
+        '<div class="nom-info">' +
+          '<div class="nom-name">' + n.name + '</div>' +
+          '<div class="nom-meta">' + n.role + (n.team?" · "+n.team:"") + ' · ' + n.email + '</div>' +
+          '<div class="nom-badges">' +
+            '<span class="nom-badge nom-badge-v">' + n.value + '</span>' +
+            '<span class="nom-badge nom-badge-p">' + n.principle + '</span>' +
+          '</div>' +
+          '<div class="nom-ts">' + n.ts + '</div>' +
+        '</div></div>';
+    }).join("") + '</div>';
+}
+
+function clearTally() {
+  if (!confirm("Clear all nominations from this device? This cannot be undone.")) return;
+  localStorage.removeItem(STORAGE_KEY);
+  updateTallyCount();
+  renderTally();
+}
+
+// ── EXPORT TALLY TXT ─────────────────────────────────────
+function downloadTallyTxt() {
+  var list = loadNominations();
+  var ts = new Date().toLocaleString("en-PH", {timeZone:"Asia/Manila"});
+  var valueCounts = {}, principalCounts = {};
+  list.forEach(function(n) {
+    valueCounts[n.value] = (valueCounts[n.value]||0)+1;
+    principalCounts[n.principle] = (principalCounts[n.principle]||0)+1;
+  });
+
+  var lines = ["SHOPEE VALUES STAR AWARDS 2026 — NOMINATIONS TALLY","Generated: "+ts,
+    "════════════════════════════════════════","",
+    "TOTAL NOMINATIONS: " + list.length,"",
+    "────────────────────────────────────────","SHOPEE VALUES BREAKDOWN","────────────────────────────────────────"];
+  VALUE_ORDER.forEach(function(v){ lines.push((valueCounts[v]||0) + "x  " + v); });
+  lines.push("","────────────────────────────────────────","SHOPEE PRINCIPLES BREAKDOWN","────────────────────────────────────────");
+  PRINCIPLE_ORDER.forEach(function(p){ lines.push((principalCounts[p]||0) + "x  " + p); });
+  lines.push("","════════════════════════════════════════","ALL NOMINEES","════════════════════════════════════════");
+  list.slice().reverse().forEach(function(n, i) {
+    lines.push("","#"+(i+1)+" — "+n.name,"Email    : "+n.email,"Role     : "+n.role+(n.team?" · "+n.team:""),
+      "Value    : "+n.value,"Principle: "+n.principle,"Submitted: "+n.ts,
+      "","Situation/Task:","  "+n.situation_task,"","Action:","  "+n.action,"","Result:","  "+n.result,"","---");
+  });
+
+  var blob = new Blob([lines.join("\n")], {type:"text/plain;charset=utf-8"});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a"); a.href=url; a.download="Shopee_Nominations_Tally_2026.txt";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+}
+
+// ── EXPORT TALLY PDF ─────────────────────────────────────
+function downloadTallyPdf() {
+  var list = loadNominations();
+  var ts = new Date().toLocaleString("en-PH", {timeZone:"Asia/Manila"});
+  var valueCounts = {}, principalCounts = {};
+  list.forEach(function(n) {
+    valueCounts[n.value]=(valueCounts[n.value]||0)+1;
+    principalCounts[n.principle]=(principalCounts[n.principle]||0)+1;
+  });
+
+  var vColors = {"We Serve":"#EE4D2D","We Adapt":"#E67E22","We Run":"#F39C12","We Commit":"#27AE60","We Stay Humble":"#8E44AD"};
+  var pColors = {"Growth Hacker":"#2980B9","User Experience":"#16A085","Efficiency Pioneer":"#D35400","Risk Guardian":"#C0392B"};
+  var maxV = Math.max(1, Math.max.apply(null, VALUE_ORDER.map(function(v){return valueCounts[v]||0;})));
+  var maxP = Math.max(1, Math.max.apply(null, PRINCIPLE_ORDER.map(function(p){return principalCounts[p]||0;})));
+
+  var vBars = VALUE_ORDER.map(function(v) {
+    var c = valueCounts[v]||0; var pct = Math.round((c/maxV)*100);
+    return '<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">' +
+      '<div style="min-width:160px;font-size:13px;font-weight:700">'+v+'</div>' +
+      '<div style="flex:1;background:#f0f0f0;border-radius:8px;height:10px;overflow:hidden">' +
+      '<div style="height:100%;width:'+pct+'%;background:'+vColors[v]+';border-radius:8px"></div></div>' +
+      '<div style="min-width:20px;text-align:right;font-size:13px;font-weight:800">'+c+'</div></div>';
+  }).join("");
+
+  var pBars = PRINCIPLE_ORDER.map(function(p) {
+    var c = principalCounts[p]||0; var pct = Math.round((c/maxP)*100);
+    return '<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">' +
+      '<div style="min-width:160px;font-size:13px;font-weight:700">'+p+'</div>' +
+      '<div style="flex:1;background:#f0f0f0;border-radius:8px;height:10px;overflow:hidden">' +
+      '<div style="height:100%;width:'+pct+'%;background:'+pColors[p]+';border-radius:8px"></div></div>' +
+      '<div style="min-width:20px;text-align:right;font-size:13px;font-weight:800">'+c+'</div></div>';
+  }).join("");
+
+  var nomRows = list.slice().reverse().map(function(n, i) {
+    var initials = n.name.split(" ").map(function(w){return w[0];}).join("").slice(0,2).toUpperCase();
+    return '<tr style="border-bottom:1px solid #f0f0f0">' +
+      '<td style="padding:10px 8px;font-weight:700">' +
+        '<div style="display:flex;align-items:center;gap:8px">' +
+        '<div style="width:32px;height:32px;border-radius:50%;background:#EE4D2D;color:white;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0">'+initials+'</div>' +
+        '<div><div style="font-weight:800">'+n.name+'</div><div style="font-size:11px;color:#888">'+n.email+'</div></div></div></td>' +
+      '<td style="padding:10px 8px;font-size:12px;color:#555">'+n.role+(n.team?" · "+n.team:"")+'</td>' +
+      '<td style="padding:10px 8px"><span style="background:#FFF3F0;color:#C93D20;border:1px solid #FFCBBF;font-size:11px;font-weight:800;padding:3px 8px;border-radius:12px">'+n.value+'</span></td>' +
+      '<td style="padding:10px 8px"><span style="background:#EBF5FB;color:#1A5276;border:1px solid #AED6F1;font-size:11px;font-weight:800;padding:3px 8px;border-radius:12px">'+n.principle+'</span></td>' +
+      '</tr>';
+  }).join("");
+
+  var win = window.open("","_blank","width=900,height:1000");
+  win.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Nominations Tally — 2026</title>' +
+    '<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">' +
+    '<style>body{font-family:Nunito,sans-serif;max-width:800px;margin:40px auto;color:#1a1a1a;padding:0 24px 60px}' +
+    'h2{font-size:15px;font-weight:900;text-transform:uppercase;letter-spacing:0.8px;color:#888;margin:28px 0 14px}' +
+    'table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;font-weight:900;text-transform:uppercase;color:#aaa;padding:8px;border-bottom:2px solid #f0f0f0;letter-spacing:0.5px}' +
+    '@media print{body{margin:20px}}</style></head><body>' +
+    '<div style="display:flex;align-items:center;gap:12px;margin-bottom:28px;padding-bottom:20px;border-bottom:3px solid #EE4D2D">' +
+    '<span style="background:#EE4D2D;color:white;font-weight:900;font-size:18px;padding:6px 14px;border-radius:8px">shopee</span>' +
+    '<div><div style="font-size:20px;font-weight:900">Values Star Awards — Nominations Tally</div>' +
+    '<div style="font-size:12px;color:#888">2026 · Generated '+ts+'</div></div></div>' +
+    '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px">' +
+    ['<div style="background:#FFF3F0;border-radius:12px;padding:16px;text-align:center;border:1px solid #FFCBBF"><div style="font-size:32px;font-weight:900;color:#EE4D2D">'+list.length+'</div><div style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;margin-top:4px">Total</div></div>',
+     '<div style="background:#FFF3F0;border-radius:12px;padding:16px;text-align:center;border:1px solid #FFCBBF"><div style="font-size:32px;font-weight:900;color:#EE4D2D">'+Object.keys(valueCounts).length+'</div><div style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;margin-top:4px">Values</div></div>',
+     '<div style="background:#FFF3F0;border-radius:12px;padding:16px;text-align:center;border:1px solid #FFCBBF"><div style="font-size:32px;font-weight:900;color:#EE4D2D">'+Object.keys(principalCounts).length+'</div><div style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;margin-top:4px">Principles</div></div>',
+     '<div style="background:#FFF3F0;border-radius:12px;padding:16px;text-align:center;border:1px solid #FFCBBF"><div style="font-size:32px;font-weight:900;color:#EE4D2D">'+new Set(list.map(function(n){return(n.team||"").toLowerCase().trim()}).filter(Boolean)).size+'</div><div style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;margin-top:4px">Teams</div></div>'].join("") + '</div>' +
+    '<h2>🔶 Shopee Values Breakdown</h2><div style="margin-bottom:28px">' + vBars + '</div>' +
+    '<h2>🔷 Shopee Principles Breakdown</h2><div style="margin-bottom:28px">' + pBars + '</div>' +
+    '<h2>🧑 All Nominees</h2>' +
+    '<table><thead><tr><th>Nominee</th><th>Role / Team</th><th>Value</th><th>Principle</th></tr></thead><tbody>' +
+    nomRows + '</tbody></table>' +
+    '<div style="margin-top:40px;padding-top:16px;border-top:1px solid #eee;font-size:11px;color:#aaa;text-align:center">Shopee Values Star Awards 2026 · Internal Nomination Tool</div>' +
+    '<script>window.onload=function(){window.print();}<\/script></body></html>');
+  win.document.close();
+}
+
+// Init
+updateTallyCount();
+</script>
+<!--
+═══════════════════════════════════════════════════
+  SETUP CHECKLIST:
+  1. Replace YOUR_ANTHROPIC_API_KEY_HERE → sk-ant-...
+  2. Deploy Apps Script → replace YOUR_DEPLOYED_APPS_SCRIPT_ID
+  3. Host on Netlify Drop (netlify.com/drop)
+═══════════════════════════════════════════════════
+-->
+</body>
+</html>
